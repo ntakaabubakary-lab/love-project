@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Love Program ❤️</title>
+
+<style>
+body{
+text-align:center;
+font-family:Arial;
+background:pink;
+margin-top:100px;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+margin:10px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+#yes{
+background:green;
+color:white;
+}
+
+#no{
+background:red;
+color:white;
+position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Nakupenda ❤️ Je, unanipenda?</h1>
+
+<button id="yes" onclick="love()">
+Ndio ❤️
+</button>
+
+<button id="no">
+Hapana 💔
+</button>
+
+<script>
+
+function love(){
+alert("Yeeeeee ❤️🥰");
+}
+
+let no=document.getElementById("no");
+
+no.addEventListener("mouseover",()=>{
+
+let x=Math.random()*700;
+let y=Math.random()*400;
+
+no.style.left=x+"px";
+no.style.top=y+"px";
+
+});
+
+</script>
+
+</body>
+</html>
